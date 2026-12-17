@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/Arena_Challenge.dir/main.cpp.o CMakeFiles/Arena_Challenge.dir/Arena.cpp.o CMakeFiles/Arena_Challenge.dir/Arma.cpp.o CMakeFiles/Arena_Challenge.dir/Gladiatore.cpp.o CMakeFiles/Arena_Challenge.dir/Guerriero.cpp.o CMakeFiles/Arena_Challenge.dir/Mago.cpp.o -o Arena_Challenge 
