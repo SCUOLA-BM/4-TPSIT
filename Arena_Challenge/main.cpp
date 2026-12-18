@@ -5,6 +5,8 @@
 #include "Guerriero.h"
 #include "Mago.h"
 #include "Assassino.h"
+#include "Golem.h"
+#include "King.h"
 
 int main() {
     // Inizializzazione seed per i numeri casuali
@@ -24,6 +26,12 @@ int main() {
 
     //Un assassino con media vita ma con danni critici
     arena.aggiungiGladiatore(new Assassino("Ombra", 100, "Pugnale", 15, 10));
+
+    //Un golem con molta vita ma poco attacco
+    arena.aggiungiGladiatore(new Golem("Blitzcrank", 300, "Mazza", 10, 5));
+
+    //Un re con tanta vita e molto attacco
+    arena.aggiungiGladiatore(new King("Maniglio", 200, "Spada", 30, 15));
 
     // Inizio dello scontro
     arena.iniziaScontro();

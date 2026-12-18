@@ -16,4 +16,9 @@ add_executable(Arena_Challenge
         Mago.cpp 
         Mago.h
         Assassino.h
-        Assassino.cpp)
+        Assassino.cpp
+        Golem.h
+        Golem.cpp
+        King.h
+        King.cpp
+)
